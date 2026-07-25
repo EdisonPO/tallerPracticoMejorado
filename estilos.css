@@ -91,3 +91,36 @@ footer p {
 .producto button:hover {
     background-color: #4e4376;
 }
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    max-width: 900px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+}
+
+.filtros input,
+.filtros select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+@media (max-width: 700px) {
+    .productos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .productos {
+        grid-template-columns: 1fr;
+    }
+}

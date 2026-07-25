@@ -20,43 +20,54 @@
     <h2>Nuestros Productos</h2>
     <p>Descubre nuestra variedad de smartphones al mejor precio.</p>
 
+    <div class="filtros">
+    <input type="text" id="buscador" placeholder="Buscar producto...">
+
+    <select id="categoria">
+        <option value="todos">Todas las categorías</option>
+        <option value="gama-alta">Gama alta</option>
+        <option value="gama-media">Gama media</option>
+        <option value="gama-baja">Gama baja</option>
+    </select>
+</div>
+
     <section class="productos">
-        <div class="producto">
+        <div class="producto" data-categoria="gama-baja">
             <img src="./imagenes/novaphone-lite.jpg" alt="Celular NovaPhone X1">
             <h3>NovaPhone X1</h3>
             <p>Precio: $299</p>
             <button>Comprar</button>
         </div>
 
-        <div class="producto">
+        <div class="producto" data-categoria="gama-media">
             <img src="./imagenes/novaphone-mini.jpg" alt="Celular NovaPhone X2 Pro">
             <h3>NovaPhone X2 Pro</h3>
             <p>Precio: $449</p>
             <button>Comprar</button>
         </div>
 
-        <div class="producto">
+        <div class="producto" data-categoria="gama-baja">
             <img src="./imagenes/novaphone-ultra.jpg" alt="Celular NovaPhone Lite">
             <h3>NovaPhone Lite</h3>
             <p>Precio: $199</p>
             <button>Comprar</button>
         </div>
 
-        <div class="producto">
+        <div class="producto" data-categoria="gama-alta">
             <img src="./imagenes/novaphone-x1.png" alt="Celular NovaPhone Max">
             <h3>NovaPhone Max</h3>
             <p>Precio: $599</p>
             <button>Comprar</button>
         </div>
 
-        <div class="producto">
+        <div class="producto" data-categoria="gama-baja">
             <img src="./imagenes/novaphone-x2-pro.jpg" alt="Celular NovaPhone Mini">
             <h3>NovaPhone Mini</h3>
             <p>Precio: $249</p>
             <button>Comprar</button>
         </div>
 
-        <div class="producto">
+        <div class="producto" data-categoria="gama-alta">
             <img src="./imagenes/novaphone.max.jpg" alt="Celular NovaPhone Ultra">
             <h3>NovaPhone Ultra</h3>
             <p>Precio: $699</p>
